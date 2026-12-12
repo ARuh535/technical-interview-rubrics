@@ -1,0 +1,9 @@
+site_name: Technical Interview Rubrics by Role
+site_description: Free scoring rubrics for backend, frontend, data and DevOps interviews.
+nav:
+  - Home: index.md
+  - Backend: backend.md
+  - Frontend: frontend.md
+  - Data: data.md
+  - DevOps: devops.md
+  - How to use them: how-to-use.md
